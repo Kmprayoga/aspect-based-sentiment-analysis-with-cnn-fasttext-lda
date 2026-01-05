@@ -1,0 +1,55 @@
+timestamp,content,aspek,confidence_aspek,sentimen,confidence_sentimen
+2026-01-05 20:21:08,pengiriman jadi mudah ke seluruh indonesia,Pengalaman Pengguna,0.782,Positif,1.0
+2026-01-05 20:26:43,kurir yang tersedia di shopee sedikitt,Pengalaman Pengguna,0.783,Positif,0.755
+2026-01-05 20:27:16,"kurir yang tersedia di shopee sedikitt, jadi susah untuk mengirim barang dengan budget terjangkau",Pengalaman Pengguna,0.876,Negatif,0.521
+2026-01-05 20:27:28,"kurir yang tersedia di shopee sedikitt, jadi susah untuk mengirim barang dengan budget terjangkau",Pengalaman Pengguna,0.876,Negatif,0.521
+2026-01-05 20:28:37,kirim dan mengirim mudah di sini,Pengalaman Pengguna,0.876,Positif,1.0
+2026-01-05 20:30:38,beli di shopee mudah dan kurirnya bagus,Pengalaman Pengguna,0.917,Positif,1.0
+2026-01-05 20:31:19,beli di shopee murah dan kurirnya bagus,Pengalaman Pengguna,0.919,Positif,0.999
+2026-01-05 20:32:29,"Saya sudah lama belanja online memakai shòpee, tp skrang2 ini knpa sya ga bsa pakai poucher, jd harus pke ongkir terus",Pengiriman & Pemesanan,0.973,Negatif,0.519
+2026-01-05 20:32:58,ongkirnya murah-murah di shopee,Pengalaman Pengguna,0.87,Positif,0.999
+2026-01-05 20:33:00,ongkirnya murah-murah di shopee,Pengalaman Pengguna,0.87,Positif,0.999
+2026-01-05 20:33:25,tempat belanja bagus dan banyak voucher,Pengalaman Pengguna,0.859,Positif,0.992
+2026-01-05 20:33:39,tempat belanja bagus dan banyak voucher dan gratis ongkir,Pengalaman Pengguna,0.938,Positif,0.989
+2026-01-05 20:33:41,tempat belanja bagus dan banyak voucher dan gratis ongkir,Pengalaman Pengguna,0.938,Positif,0.989
+2026-01-05 20:33:44,Tempat perbelanjaan akuu bagus dan banyak vocer gratis juga dan juga gratis ongkir lagi saya sangat menyukainya,Pengalaman Pengguna,0.911,Positif,0.979
+2026-01-05 20:33:46,Tempat perbelanjaan akuu bagus dan banyak vocer gratis juga dan juga gratis ongkir lagi saya sangat menyukainya,Pengalaman Pengguna,0.911,Positif,0.979
+2026-01-05 20:34:02,apikasi belanja_online mudah harga_jangkau toko produk ori open,Pengalaman Pengguna,0.929,Positif,1.0
+2026-01-05 20:34:03,apikasi belanja_online mudah harga_jangkau toko produk ori open,Pengalaman Pengguna,0.929,Positif,1.0
+2026-01-05 20:34:08,apikasi belanja_online mudah harga_jangkau toko produk ori open,Pengalaman Pengguna,0.929,Positif,1.0
+2026-01-05 20:34:34,"Barang murah dan bagus,,cuma saya minta toko fiktif di shopee itu di tindaki,,bukan cuma di sanksi,,tapi laporkan ke pihak yg berwajib biar di tangkap oknum toko fiktif itu",Pengiriman & Pemesanan,0.98,Negatif,0.598
+2026-01-05 20:34:48,barang murah dan bagus,Pengalaman Pengguna,0.833,Positif,0.999
+2026-01-05 20:35:12,Alhamdulillah....seneng banget belanja d shopee tak perlu belanja kemana mana cukup di shopee sudah lengkap tp beberapa hari ini kok tidak bisa cod ya mudah mudahan segera bisa kembali seperti biasa bisa cod an lagi,Pengiriman & Pemesanan,0.508,Positif,0.979
+2026-01-05 20:35:30,"Udah 7 tahun pake shopee kualitas aplikasi ditingkatkan lagi ya kak🙏🏻 Notes : kadang suka susah kembali kalo udah liat produk, jadi harus restart aplikasi + cari produk lagi.",Pengiriman & Pemesanan,0.973,Negatif,0.767
+2026-01-05 20:35:31,"Udah 7 tahun pake shopee kualitas aplikasi ditingkatkan lagi ya kak🙏🏻 Notes : kadang suka susah kembali kalo udah liat produk, jadi harus restart aplikasi + cari produk lagi.",Pengiriman & Pemesanan,0.973,Negatif,0.767
+2026-01-05 20:35:43,"Keranjang kuning the best e-commers, belanja apapun gratis ongkir, pengiriman cepat, seluruh aspek pelayanan sangat memuaskan.",Pengalaman Pengguna,0.924,Positif,0.998
+2026-01-05 20:35:44,"Keranjang kuning the best e-commers, belanja apapun gratis ongkir, pengiriman cepat, seluruh aspek pelayanan sangat memuaskan.",Pengalaman Pengguna,0.924,Positif,0.998
+2026-01-05 20:36:09,"Pesan barang di shopee sesuai dng pesanan dan dtng dng tepat waktu bahkan sebelum waktunya sdh dtng, sy puas sih belanja di shopee",Pengalaman Pengguna,0.68,Positif,0.929
+2026-01-05 20:36:11,"Pesan barang di shopee sesuai dng pesanan dan dtng dng tepat waktu bahkan sebelum waktunya sdh dtng, sy puas sih belanja di shopee",Pengalaman Pengguna,0.68,Positif,0.929
+2026-01-05 20:36:23,"Semakin kesini semakin kecewa sama aplikasi yang 1 ini, masa top up dari tanggal 21 sampe sekarang gak masuk padahal itu untuk bayar paylater dan bunga di paylater terus bertambah , merasa sangat dirugikan",Pengiriman & Pemesanan,0.984,Negatif,0.986
+2026-01-05 20:36:24,"Semakin kesini semakin kecewa sama aplikasi yang 1 ini, masa top up dari tanggal 21 sampe sekarang gak masuk padahal itu untuk bayar paylater dan bunga di paylater terus bertambah , merasa sangat dirugikan",Pengiriman & Pemesanan,0.984,Negatif,0.986
+2026-01-05 20:37:01,"Makin parah shope, gk bisa masuk ke akunku lagi.. udh verivikasi link gk bisa masuk. Uninstal aja laaah udh parah apk ini",Pengiriman & Pemesanan,0.996,Negatif,0.985
+2026-01-05 20:37:03,"Makin parah shope, gk bisa masuk ke akunku lagi.. udh verivikasi link gk bisa masuk. Uninstal aja laaah udh parah apk ini",Pengiriman & Pemesanan,0.996,Negatif,0.985
+2026-01-05 20:37:16,Saya suka belanja di shopee barang selalu sesuai dan proses nya cepat dan ada jaminan utk konsumen,Pengalaman Pengguna,0.887,Positif,0.945
+2026-01-05 20:37:25,Saya suka belanja di shopee barang selalu sesuai,Pengalaman Pengguna,0.912,Positif,0.997
+2026-01-05 20:37:27,Saya suka belanja di shopee barang selalu sesuai,Pengalaman Pengguna,0.912,Positif,0.997
+2026-01-05 20:37:32,Saya suka belanja di shopee barang selalu,Pengalaman Pengguna,0.892,Positif,0.995
+2026-01-05 20:37:37,Saya suka belanja,Pengalaman Pengguna,0.752,Positif,0.999
+2026-01-05 20:37:40,Saya suka,Pengalaman Pengguna,0.633,Positif,0.991
+2026-01-05 20:37:41,Saya suka,Pengalaman Pengguna,0.633,Positif,0.991
+2026-01-05 20:37:44,Saya,Pengalaman Pengguna,0.582,Positif,0.603
+2026-01-05 20:38:21,ongkir,Pengalaman Pengguna,0.614,Positif,0.585
+2026-01-05 20:38:22,ongkir,Pengalaman Pengguna,0.614,Positif,0.585
+2026-01-05 20:38:23,ongkir,Pengalaman Pengguna,0.614,Positif,0.585
+2026-01-05 20:38:29,kurir,Pengalaman Pengguna,0.539,Negatif,0.512
+2026-01-05 20:38:36,ongkir kurir bagus,Pengalaman Pengguna,0.649,Positif,0.983
+2026-01-05 20:38:37,ongkir kurir bagus,Pengalaman Pengguna,0.649,Positif,0.983
+2026-01-05 20:38:58,ongkir kurir bagus paylater,Pengalaman Pengguna,0.649,Positif,0.969
+2026-01-05 20:39:20,"ongkir kurir bagus paylater saldo
+",Pengiriman & Pemesanan,0.671,Negatif,0.921
+2026-01-05 20:39:24,ongkir kurir bagus paylater saldo,Pengiriman & Pemesanan,0.671,Negatif,0.921
+2026-01-05 20:39:30,ongkir kurir bagus saldo,Pengiriman & Pemesanan,0.572,Negatif,0.776
+2026-01-05 20:39:37,ongkir kurir saldo,Pengiriman & Pemesanan,0.656,Negatif,0.952
+2026-01-05 20:39:41,ongkir saldo,Pengalaman Pengguna,0.543,Negatif,0.892
+2026-01-05 20:39:46,ongkir kurir saldo,Pengiriman & Pemesanan,0.656,Negatif,0.952
+2026-01-05 20:39:51,saldo,Pengalaman Pengguna,0.503,Negatif,0.847
