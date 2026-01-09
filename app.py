@@ -11,9 +11,6 @@ from utils.loader import load_aspek_model, load_sentimen_model
 from utils.predictor import predict_aspek, predict_sentimen
 
 
-# =========================================================
-# STREAMLIT CONFIG
-# =========================================================
 st.set_page_config(
     page_title="Aspect-Based Sentiment Analysis",
     layout="wide"
@@ -27,9 +24,6 @@ if "page" not in st.session_state:
     st.session_state.page = "input"
 
 
-# =========================================================
-# LOAD MODELS
-# =========================================================
 @st.cache_resource
 def load_all_models():
     aspek_model, aspek_tok, aspek_le = load_aspek_model()
@@ -40,9 +34,6 @@ def load_all_models():
 aspek_model, aspek_tok, aspek_le, sent_model, sent_tok, sent_labels = load_all_models()
 
 
-# =========================================================
-# PREPROCESSING
-# =========================================================
 stemmer = StemmerFactory().create_stemmer()
 stopwords = set(StopWordRemoverFactory().get_stop_words())
 
@@ -71,9 +62,6 @@ def preprocess_text(text: str) -> str:
     return " ".join(tokens)
 
 
-# =========================================================
-# UTIL FUNCTIONS
-# =========================================================
 def save_result(text, aspek, conf_aspek, sentimen, conf_sentimen):
     row = {
         "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -113,37 +101,28 @@ def analyze_text(text):
     }
 
 
-# =========================================================
-# SIDEBAR
-# =========================================================
 with st.sidebar:
-    st.markdown("## 🔍 ABSA Dashboard")
+    st.markdown("## ABSA Dashboard")
     st.caption("Aspect-Based Sentiment Analysis")
 
     st.markdown("---")
 
-    if st.button("📝 Input Analisis", use_container_width=True):
+    if st.button("Input Analisis", use_container_width=True):
         st.session_state.page = "input"
 
-    if st.button("📊 Riwayat Analisis", use_container_width=True):
+    if st.button("Riwayat Analisis", use_container_width=True):
         st.session_state.page = "history"
 
     st.markdown("---")
     st.caption("CNN + FastText Model")
 
 
-# =========================================================
-# PAGE: INPUT
-# =========================================================
 if st.session_state.page == "input":
     st.title("Aspect-Based Sentiment Analysis")
     st.write("Prediksi **aspek** dan **sentimen** ulasan pengguna")
 
-    tab1, tab2 = st.tabs(["📝 Input Teks", "📂 Upload File"])
+    tab1, tab2 = st.tabs(["Input Teks", "Upload File"])
 
-    # -----------------------------
-    # TAB 1 — INPUT TEKS
-    # -----------------------------
     with tab1:
         text = st.text_area(
             "Masukkan ulasan:",
@@ -176,15 +155,12 @@ if st.session_state.page == "input":
                     st.info("Confidence rendah → teks ambigu atau kompleks.")
 
                 st.download_button(
-                    "⬇️ Download Hasil (CSV)",
+                    "Download Hasil (CSV)",
                     pd.DataFrame([result]).to_csv(index=False).encode("utf-8-sig"),
                     "hasil_analisis.csv",
                     "text/csv",
                 )
 
-    # -----------------------------
-    # TAB 2 — UPLOAD FILE
-    # -----------------------------
     with tab2:
         uploaded_file = st.file_uploader(
             "Upload file CSV atau TXT",
@@ -206,7 +182,7 @@ if st.session_state.page == "input":
                 texts = uploaded_file.read().decode("utf-8").splitlines()
                 texts = [t.strip() for t in texts if t.strip()]
 
-        if st.button("🔍 Analisis File"):
+        if st.button("Analisis File"):
             if len(texts) == 0:
                 st.warning("File kosong atau format tidak sesuai")
             else:
@@ -221,18 +197,15 @@ if st.session_state.page == "input":
                 st.dataframe(df_result, use_container_width=True)
 
                 st.download_button(
-                    "⬇️ Download Hasil Analisis (CSV)",
+                    "Download Hasil Analisis (CSV)",
                     df_result.to_csv(index=False).encode("utf-8-sig"),
                     "hasil_analisis_batch.csv",
                     "text/csv",
                 )
 
 
-# =========================================================
-# PAGE: HISTORY
-# =========================================================
 elif st.session_state.page == "history":
-    st.title("📊 Riwayat Analisis")
+    st.title("Riwayat Analisis")
 
     if not os.path.exists(RESULT_FILE):
         st.info("Belum ada riwayat analisis.")
@@ -242,7 +215,7 @@ elif st.session_state.page == "history":
         st.dataframe(df_hist, use_container_width=True)
 
         st.download_button(
-            "⬇️ Download Semua Riwayat (CSV)",
+            "Download Semua Riwayat (CSV)",
             df_hist.to_csv(index=False).encode("utf-8-sig"),
             "riwayat_analisis_absa.csv",
             "text/csv",
